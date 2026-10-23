@@ -38,8 +38,6 @@ For Wayland alternatives for xdotool see: https://www.reddit.com/r/linuxquestion
 
 Basically you need to install ydotool and the ydotoold daemon.
 
-Note: The first time I did this is worked flawlessly, on a second machine for the life of me I cannot get it to work, so your results may vary.
-
 ## In Use
 
 To list the midi controllers connected in X11:
