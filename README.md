@@ -131,4 +131,8 @@ The Jamjum has 3 pad banks which are accessible via the "Pad Bank" key, while th
 
 In terms of software to change the colors of the pads the Jamjum is much better, but both are kind of janky and you'll need Windows (SMC-PAD) or Windows, MacOS, Android, or iOs (Jamjum). I didn't change the default notes of the midi keys on either, but the SMC-PAD definitely needs an increase in sensitivity.
 
+AutoHotKeys (11/26/2026)
+
+I added the AutoHotKeys script for users with a Sayodevice on Windows. You'll need to know how to use AutoHotKeys and make it launch on boot. Yuse your google fu (search) for how to do it, but it's pretty easy.  
+
 Good luck!
