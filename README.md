@@ -133,7 +133,7 @@ In terms of software to change the colors of the pads the Jamjum is much better,
 
 AutoHotKeys (11/26/2026)
 
-I added the AutoHotKeys folder and script for users with a Sayodevice on Windows. You'll need to know how to use AutoHotKeys and make it launch on boot. Yuse your google fu (search) for how to do it, but it's pretty easy.
+I added the AutoHotKeys folder and script for users with a Sayodevice on Windows. You'll need to know how to use AutoHotKeys and make it launch on boot. Use your google fu (search) for how to do it, but it's pretty easy.
 
 I've installed it at C:\users\< my username > to keep it out of way.
 
