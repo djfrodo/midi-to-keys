@@ -133,6 +133,10 @@ In terms of software to change the colors of the pads the Jamjum is much better,
 
 AutoHotKeys (11/26/2026)
 
+After a month my mother explained that the midi pads didn't give her enough tactile feedback when pressed, so I got a Sayodevice with hotswapable switches and a set of clear keycaps which she loves.
+
+You can find the description here: https://www.headcycle.com/h/visuallyimpaired/comments/022d155eab58/a-small-tactile-web-assistant-for-the-visually
+
 I added the AutoHotKeys folder and script for users with a Sayodevice on Windows. You'll need to know how to use AutoHotKeys and make it launch on boot. Use your google fu (search) for how to do it, but it's pretty easy.
 
 I've installed it at C:\users\< my username > to keep it out of way.
